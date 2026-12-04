@@ -1,0 +1,12 @@
+{
+  "appName": "Kisan Saathi",
+  "tagline": "Your farming companion",
+  "profile": "Profile",
+  "stage0Title": "Setup complete",
+  "stage0Body": "The farmer app is running. Next we add login and registration.",
+  "apiStatus": "Server status",
+  "apiOk": "Connected",
+  "apiChecking": "Checking...",
+  "apiDown": "Not reachable",
+  "language": "Language"
+}
