@@ -1,12 +1,13 @@
 import os
 
-from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-load_dotenv()
+import settings
+from auth_routes import router as auth_router
+from me_routes import router as me_router
 
-app = FastAPI(title="Kisan Saathi API", version="0.1.0")
+app = FastAPI(title="Kisan Saathi API", version="0.2.0")
 
 origins = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",") if o.strip()]
 app.add_middleware(
@@ -17,6 +18,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(auth_router)
+app.include_router(me_router)
+
 
 @app.get("/")
 def root():
@@ -25,13 +29,15 @@ def root():
 
 @app.get("/health")
 def health():
+    missing = settings.check_config()
     return {
-        "status": "ok",
+        "status": "ok" if not missing else "needs_setup",
+        "missing_settings": missing,
         "version": app.version,
-        "env": os.getenv("APP_ENV", "development"),
+        "env": settings.APP_ENV,
         "providers": {
             "weather": os.getenv("WEATHER_PROVIDER", "mock"),
             "disease_model": os.getenv("DISEASE_MODEL", "mock"),
-            "otp": os.getenv("OTP_PROVIDER", "mock"),
+            "otp": settings.OTP_PROVIDER,
         },
     }

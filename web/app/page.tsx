@@ -1,37 +1,65 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect } from "react";
 import Header from "@/components/Header";
+import { useAuth } from "@/lib/auth";
 import { useLang } from "@/lib/i18n";
 
-type Status = "checking" | "ok" | "down";
+const FEATURES = ["featureCrop", "featureScan", "featureRisk", "featureMarket", "featureSchemes"];
 
 export default function Home() {
   const { t } = useLang();
-  const [status, setStatus] = useState<Status>("checking");
+  const { status, farmer } = useAuth();
+  const router = useRouter();
 
   useEffect(() => {
-    const api = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
-    fetch(`${api}/health`)
-      .then((r) => (r.ok ? setStatus("ok") : setStatus("down")))
-      .catch(() => setStatus("down"));
-  }, []);
+    if (status === "out") router.replace("/login");
+  }, [status, router]);
 
-  const label = status === "ok" ? t("apiOk") : status === "down" ? t("apiDown") : t("apiChecking");
+  if (status !== "in" || !farmer) {
+    return (
+      <>
+        <Header />
+        <main className="page">
+          <p className="muted center">{t("loading")}</p>
+        </main>
+      </>
+    );
+  }
 
   return (
     <>
       <Header />
       <main className="page">
         <section className="hero">
-          <p className="eyebrow">{t("tagline")}</p>
-          <h1>{t("stage0Title")}</h1>
-          <p>{t("stage0Body")}</p>
+          <p className="eyebrow">{t("welcome")}</p>
+          <h1>{farmer.name}</h1>
+          <p>
+            {t("yourId")}: <strong>{farmer.farmer_code}</strong>
+          </p>
         </section>
 
-        <section className="card">
-          <span className="cap">{t("apiStatus")}</span>
-          <span className={`pill ${status}`}>{label}</span>
+        {!farmer.profile_complete && (
+          <section className="card warn">
+            <div>
+              <strong>{t("completeTitle")}</strong>
+              <p className="muted small">{t("completeBody")}</p>
+            </div>
+            <Link className="btn" href="/profile">
+              {t("completeBtn")}
+            </Link>
+          </section>
+        )}
+
+        <section className="grid">
+          {FEATURES.map((f) => (
+            <div key={f} className="tile">
+              <strong>{t(f)}</strong>
+              <span className="pill">{t("comingSoon")}</span>
+            </div>
+          ))}
         </section>
       </main>
     </>
