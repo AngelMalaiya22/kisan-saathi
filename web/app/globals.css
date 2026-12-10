@@ -156,3 +156,13 @@ details summary { cursor: pointer; font-weight: 700; color: var(--green-2); padd
 .why-note { font-size: 12px; font-weight: 600; }
 .upt { color: #0b6b46; }
 .downt { color: var(--bad); }
+
+/* ---------- Stage 2 part 2: fertilizer ---------- */
+.pill.warnp { background: #fdf0d5; color: #8a5a00; }
+.dose { font-size: 28px; font-weight: 800; margin: 0; color: var(--green); }
+.dose small { font-size: 14px; font-weight: 600; color: var(--muted); }
+.buy { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.buy li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.buy li:last-child { border-bottom: 0; }
+.buy-name { font-weight: 800; }
+.buy li > span:last-child { text-align: right; }

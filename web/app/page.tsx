@@ -9,6 +9,7 @@ import { useLang } from "@/lib/i18n";
 
 const FEATURES: { key: string; href?: string }[] = [
   { key: "featureCrop", href: "/crop" },
+  { key: "featureFert", href: "/fertilizer" },
   { key: "featureScan" },
   { key: "featureRisk" },
   { key: "featureMarket" },

@@ -1,0 +1,17 @@
+{
+  "_note": "Edit this file to change the rules. All amounts are nutrient kg per hectare unless stated. Have an agronomist confirm these before wide use.",
+  "ratings": {
+    "n": { "low_below": 280, "high_above": 560 },
+    "p": { "low_below": 10,  "high_above": 25 },
+    "k": { "low_below": 108, "high_above": 280 },
+    "oc": { "low_below": 0.5, "high_above": 0.75 }
+  },
+  "dose_factor": { "low": 1.25, "medium": 1.0, "high": 0.5 },
+  "fym_tonnes_per_ha": { "low": 10, "medium": 5, "high": 0 },
+  "products": {
+    "urea": { "n": 0.46 },
+    "dap": { "n": 0.18, "p": 0.46 },
+    "mop": { "k": 0.60 }
+  },
+  "acre_in_hectares": 0.4047
+}

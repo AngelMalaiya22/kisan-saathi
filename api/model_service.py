@@ -221,4 +221,10 @@ def get_model() -> CropModel:
 
 def model_status() -> dict:
     path = MODEL_DIR / "rf_model.joblib"
-    return {"model_file": path.exists(), "background_file": (MODEL_DIR / "background.csv").exists(), "meta_file": (MODEL_DIR / "meta.json").exists()}
+    return {
+        "model_file": path.exists(),
+        "background_file": (MODEL_DIR / "background.csv").exists(),
+        "meta_file": (MODEL_DIR / "meta.json").exists(),
+        "crop_profiles_file": (MODEL_DIR / "crop_profiles.csv").exists(),
+        "fertilizer_rules_file": (MODEL_DIR / "fertilizer_rules.json").exists(),
+    }

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import Header from "@/components/Header";
@@ -245,6 +246,7 @@ export default function CropPage() {
                     })}
                   </ul>
                 </details>
+                <Link className="btn ghost" href={`/fertilizer?crop=${r.id}`}>{t("fertForCrop")}</Link>
               </article>
             ))}
 

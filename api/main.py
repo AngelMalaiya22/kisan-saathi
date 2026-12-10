@@ -6,10 +6,11 @@ from fastapi.middleware.cors import CORSMiddleware
 import settings
 from auth_routes import router as auth_router
 from crop_routes import router as crop_router
+from fertilizer_routes import router as fert_router
 from me_routes import router as me_router
 from model_service import model_status
 
-app = FastAPI(title="Kisan Saathi API", version="0.3.0")
+app = FastAPI(title="Kisan Saathi API", version="0.4.0")
 
 origins = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",") if o.strip()]
 app.add_middleware(
@@ -23,6 +24,7 @@ app.add_middleware(
 app.include_router(auth_router)
 app.include_router(me_router)
 app.include_router(crop_router)
+app.include_router(fert_router)
 
 
 @app.get("/")
