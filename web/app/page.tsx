@@ -7,7 +7,13 @@ import Header from "@/components/Header";
 import { useAuth } from "@/lib/auth";
 import { useLang } from "@/lib/i18n";
 
-const FEATURES = ["featureCrop", "featureScan", "featureRisk", "featureMarket", "featureSchemes"];
+const FEATURES: { key: string; href?: string }[] = [
+  { key: "featureCrop", href: "/crop" },
+  { key: "featureScan" },
+  { key: "featureRisk" },
+  { key: "featureMarket" },
+  { key: "featureSchemes" },
+];
 
 export default function Home() {
   const { t } = useLang();
@@ -54,12 +60,19 @@ export default function Home() {
         )}
 
         <section className="grid">
-          {FEATURES.map((f) => (
-            <div key={f} className="tile">
-              <strong>{t(f)}</strong>
-              <span className="pill">{t("comingSoon")}</span>
-            </div>
-          ))}
+          {FEATURES.map((f) =>
+            f.href ? (
+              <Link key={f.key} href={f.href} className="tile live">
+                <strong>{t(f.key)}</strong>
+                <span className="pill ok">{t("open")}</span>
+              </Link>
+            ) : (
+              <div key={f.key} className="tile">
+                <strong>{t(f.key)}</strong>
+                <span className="pill">{t("comingSoon")}</span>
+              </div>
+            ),
+          )}
         </section>
       </main>
     </>

@@ -5,3 +5,5 @@ python-multipart>=0.0.9
 supabase>=2.9
 argon2-cffi>=23.1
 PyJWT>=2.8
+# Your model file was saved with scikit-learn 1.5.x, so we use the same family here
+scikit-learn==1.5.2

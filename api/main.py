@@ -5,9 +5,11 @@ from fastapi.middleware.cors import CORSMiddleware
 
 import settings
 from auth_routes import router as auth_router
+from crop_routes import router as crop_router
 from me_routes import router as me_router
+from model_service import model_status
 
-app = FastAPI(title="Kisan Saathi API", version="0.2.0")
+app = FastAPI(title="Kisan Saathi API", version="0.3.0")
 
 origins = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",") if o.strip()]
 app.add_middleware(
@@ -20,6 +22,7 @@ app.add_middleware(
 
 app.include_router(auth_router)
 app.include_router(me_router)
+app.include_router(crop_router)
 
 
 @app.get("/")
@@ -35,6 +38,7 @@ def health():
         "missing_settings": missing,
         "version": app.version,
         "env": settings.APP_ENV,
+        "model": model_status(),
         "providers": {
             "weather": os.getenv("WEATHER_PROVIDER", "mock"),
             "disease_model": os.getenv("DISEASE_MODEL", "mock"),

@@ -1,0 +1,344 @@
+[
+ {
+  "id": 0,
+  "en": "Cabbage",
+  "hi": "पत्ता गोभी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 1,
+  "en": "Pearl millet",
+  "hi": "बाजरा",
+  "hi_reviewed": false
+ },
+ {
+  "id": 2,
+  "en": "Annual moringa",
+  "hi": "सहजन",
+  "hi_reviewed": false
+ },
+ {
+  "id": 3,
+  "en": "Ash gourd",
+  "hi": "पेठा",
+  "hi_reviewed": false
+ },
+ {
+  "id": 4,
+  "en": "Beetroot",
+  "hi": "चुकंदर",
+  "hi_reviewed": false
+ },
+ {
+  "id": 5,
+  "en": "Bengalgram",
+  "hi": "चना",
+  "hi_reviewed": false
+ },
+ {
+  "id": 6,
+  "en": "Bhendi",
+  "hi": "भिंडी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 7,
+  "en": "Bitter gourd",
+  "hi": "करेला",
+  "hi_reviewed": false
+ },
+ {
+  "id": 8,
+  "en": "Blackgram",
+  "hi": "उड़द",
+  "hi_reviewed": false
+ },
+ {
+  "id": 9,
+  "en": "Bottle gourd",
+  "hi": "लौकी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 10,
+  "en": "Brinjal",
+  "hi": "बैंगन",
+  "hi_reviewed": false
+ },
+ {
+  "id": 11,
+  "en": "Capsicum",
+  "hi": "शिमला मिर्च",
+  "hi_reviewed": false
+ },
+ {
+  "id": 12,
+  "en": "Carrot",
+  "hi": "गाजर",
+  "hi_reviewed": false
+ },
+ {
+  "id": 13,
+  "en": "Castor",
+  "hi": "अरंडी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 14,
+  "en": "Cauliflower",
+  "hi": "फूलगोभी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 15,
+  "en": "Chillies",
+  "hi": "मिर्च",
+  "hi_reviewed": false
+ },
+ {
+  "id": 16,
+  "en": "Chowchow",
+  "hi": "चायोटे (चौ-चौ)",
+  "hi_reviewed": false
+ },
+ {
+  "id": 17,
+  "en": "Cluster bean",
+  "hi": "ग्वार",
+  "hi_reviewed": false
+ },
+ {
+  "id": 18,
+  "en": "Cotton",
+  "hi": "कपास",
+  "hi_reviewed": false
+ },
+ {
+  "id": 19,
+  "en": "Cowpea",
+  "hi": "लोबिया",
+  "hi_reviewed": false
+ },
+ {
+  "id": 20,
+  "en": "Cucumber",
+  "hi": "खीरा",
+  "hi_reviewed": false
+ },
+ {
+  "id": 21,
+  "en": "Elephant foot yam",
+  "hi": "जिमीकंद (सूरन)",
+  "hi_reviewed": false
+ },
+ {
+  "id": 22,
+  "en": "French bean",
+  "hi": "फ्रेंच बीन",
+  "hi_reviewed": false
+ },
+ {
+  "id": 23,
+  "en": "Gingely",
+  "hi": "तिल",
+  "hi_reviewed": false
+ },
+ {
+  "id": 24,
+  "en": "Greengram",
+  "hi": "मूंग",
+  "hi_reviewed": false
+ },
+ {
+  "id": 25,
+  "en": "Groundnut",
+  "hi": "मूंगफली",
+  "hi_reviewed": false
+ },
+ {
+  "id": 26,
+  "en": "Horsegram",
+  "hi": "कुलथी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 27,
+  "en": "Jute",
+  "hi": "जूट",
+  "hi_reviewed": false
+ },
+ {
+  "id": 28,
+  "en": "Kudiraivali",
+  "hi": "सांवा (बार्नयार्ड बाजरा)",
+  "hi_reviewed": false
+ },
+ {
+  "id": 29,
+  "en": "Maize",
+  "hi": "मक्का",
+  "hi_reviewed": false
+ },
+ {
+  "id": 30,
+  "en": "Muskmelon",
+  "hi": "खरबूजा",
+  "hi_reviewed": false
+ },
+ {
+  "id": 31,
+  "en": "Onion",
+  "hi": "प्याज",
+  "hi_reviewed": false
+ },
+ {
+  "id": 32,
+  "en": "Panivaragu",
+  "hi": "चीना",
+  "hi_reviewed": false
+ },
+ {
+  "id": 33,
+  "en": "Peas",
+  "hi": "मटर",
+  "hi_reviewed": false
+ },
+ {
+  "id": 34,
+  "en": "Pumpkin",
+  "hi": "कद्दू",
+  "hi_reviewed": false
+ },
+ {
+  "id": 35,
+  "en": "Radish",
+  "hi": "मूली",
+  "hi_reviewed": false
+ },
+ {
+  "id": 36,
+  "en": "Ragi",
+  "hi": "रागी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 37,
+  "en": "Redgram",
+  "hi": "अरहर",
+  "hi_reviewed": false
+ },
+ {
+  "id": 38,
+  "en": "Ribbed gourd",
+  "hi": "तोरई",
+  "hi_reviewed": false
+ },
+ {
+  "id": 39,
+  "en": "Rice",
+  "hi": "धान (चावल)",
+  "hi_reviewed": false
+ },
+ {
+  "id": 40,
+  "en": "Samai",
+  "hi": "कुटकी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 41,
+  "en": "Small onion",
+  "hi": "छोटा प्याज",
+  "hi_reviewed": false
+ },
+ {
+  "id": 42,
+  "en": "Snake gourd",
+  "hi": "चिचिंडा",
+  "hi_reviewed": false
+ },
+ {
+  "id": 43,
+  "en": "Sorghum",
+  "hi": "ज्वार",
+  "hi_reviewed": false
+ },
+ {
+  "id": 44,
+  "en": "Soyabean",
+  "hi": "सोयाबीन",
+  "hi_reviewed": false
+ },
+ {
+  "id": 45,
+  "en": "Sugarbeet",
+  "hi": "चुकंदर (शुगर बीट)",
+  "hi_reviewed": false
+ },
+ {
+  "id": 46,
+  "en": "Sugarcane",
+  "hi": "गन्ना",
+  "hi_reviewed": false
+ },
+ {
+  "id": 47,
+  "en": "Sunflower",
+  "hi": "सूरजमुखी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 48,
+  "en": "Sweet potato",
+  "hi": "शकरकंद",
+  "hi_reviewed": false
+ },
+ {
+  "id": 49,
+  "en": "Tapoica",
+  "hi": "टैपिओका (कसावा)",
+  "hi_reviewed": false
+ },
+ {
+  "id": 50,
+  "en": "Thinai",
+  "hi": "कंगनी",
+  "hi_reviewed": false
+ },
+ {
+  "id": 51,
+  "en": "Tinda",
+  "hi": "टिंडा",
+  "hi_reviewed": false
+ },
+ {
+  "id": 52,
+  "en": "Tomato",
+  "hi": "टमाटर",
+  "hi_reviewed": false
+ },
+ {
+  "id": 53,
+  "en": "Varagu",
+  "hi": "कोदो",
+  "hi_reviewed": false
+ },
+ {
+  "id": 54,
+  "en": "Vegetable cowpea",
+  "hi": "सब्ज़ी लोबिया",
+  "hi_reviewed": false
+ },
+ {
+  "id": 55,
+  "en": "Watermelon",
+  "hi": "तरबूज",
+  "hi_reviewed": false
+ },
+ {
+  "id": 56,
+  "en": "Wheat",
+  "hi": "गेहूं",
+  "hi_reviewed": false
+ }
+]

@@ -130,3 +130,29 @@ h2 { margin: 0; font-size: 20px; }
 .tile { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
 .card.warn { border-color: #f2b84b; background: #fff8e6; }
 .card.warn .btn { white-space: nowrap; }
+
+/* ---------- Stage 2: crop advice ---------- */
+.gap { gap: 14px; display: flex; flex-direction: column; }
+a.tile { text-decoration: none; color: inherit; }
+.tile.live { border-color: var(--green-2); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 999px; padding: 9px 14px; font-weight: 600; font-size: 13px; text-align: left; }
+.chip.on { background: var(--green); color: #fff; border-color: var(--green); }
+.check { display: flex; gap: 10px; align-items: center; font-size: 14px; }
+.check input { width: 18px; height: 18px; }
+
+.result-head { display: flex; align-items: center; gap: 10px; }
+.rank { width: 28px; height: 28px; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; flex: none; }
+.crop-name { flex: 1; font-size: 18px; }
+.score { font-weight: 800; font-size: 20px; color: var(--green); }
+.bar { height: 10px; background: #ece9dc; border-radius: 999px; overflow: hidden; }
+.bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--green-2), var(--green)); border-radius: 999px; }
+details summary { cursor: pointer; font-weight: 700; color: var(--green-2); padding: 4px 0; }
+.why { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-direction: column; gap: 12px; }
+.why-bar { height: 8px; background: #f0eee4; border-radius: 999px; margin: 4px 0; }
+.why-bar span { display: block; height: 100%; border-radius: 999px; }
+.why-bar .up { background: var(--green-2); }
+.why-bar .down { background: var(--bad); }
+.why-note { font-size: 12px; font-weight: 600; }
+.upt { color: #0b6b46; }
+.downt { color: var(--bad); }
