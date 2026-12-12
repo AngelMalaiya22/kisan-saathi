@@ -1,0 +1,391 @@
+{
+ "safety": {
+  "en": "Wear gloves, a mask and full clothes when you spray. Spray in the morning or evening, keep children and animals away, and respect the waiting time before harvest. Always follow the product label. Sprays are the last step, not the first.",
+  "hi": "छिड़काव करते समय दस्ताने, मास्क और पूरे कपड़े पहनें। सुबह या शाम को छिड़कें, बच्चों और पशुओं को दूर रखें और तुड़ाई से पहले का इंतज़ार समय मानें। हमेशा दवा के लेबल का पालन करें। छिड़काव आख़िरी कदम है, पहला नहीं।"
+ },
+ "reviewed": false,
+ "diseases": [
+  {
+   "key": "wheat_yellow_rust",
+   "crop_id": 56,
+   "crop": {
+    "en": "Wheat",
+    "hi": "गेहूं"
+   },
+   "name": {
+    "en": "Yellow rust",
+    "hi": "पीला रतुआ"
+   },
+   "symptoms": {
+    "en": "Yellow to orange powdery stripes along the leaf veins. Leaves dry up. It spreads fast in cool, humid weather.",
+    "hi": "पत्तियों की नसों के साथ पीली से नारंगी पाउडर जैसी धारियाँ बनती हैं। पत्तियाँ सूख जाती हैं। ठंडे और नम मौसम में यह तेज़ी से फैलता है।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Grow rust-resistant wheat varieties recommended for your area.",
+      "hi": "अपने इलाके के लिए सुझाई गई रतुआ-रोधी गेहूं की किस्में उगाएँ।"
+     },
+     {
+      "en": "Sow on time and avoid very thick sowing.",
+      "hi": "समय पर बुवाई करें और बहुत घनी बुवाई न करें।"
+     },
+     {
+      "en": "Avoid too much nitrogen fertilizer. Check the field every week from January.",
+      "hi": "नाइट्रोजन खाद ज़्यादा न दें। जनवरी से हर हफ़्ते खेत देखें।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "There are few biological options for rust. Focus on resistant varieties and early detection.",
+      "hi": "रतुआ के लिए जैविक विकल्प कम हैं। रोग-रोधी किस्मों और जल्दी पहचान पर ध्यान दें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "If it is spreading, spray a recommended fungicide such as propiconazole or tebuconazole. Follow the label dose. Spray again after about 15 days only if needed.",
+      "hi": "अगर यह फैल रहा है तो प्रोपिकोनाज़ोल या टेबुकोनाज़ोल जैसी सुझाई गई फफूंदनाशक दवा छिड़कें। लेबल की मात्रा मानें। ज़रूरत हो तभी करीब 15 दिन बाद दोबारा छिड़कें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "rice_blast",
+   "crop_id": 39,
+   "crop": {
+    "en": "Rice",
+    "hi": "धान"
+   },
+   "name": {
+    "en": "Blast",
+    "hi": "झोंका रोग (ब्लास्ट)"
+   },
+   "symptoms": {
+    "en": "Diamond-shaped spots with a grey centre and brown edge on leaves. In bad cases the neck of the panicle rots and breaks.",
+    "hi": "पत्तियों पर बीच में धूसर और किनारे भूरे रंग के आँख जैसे धब्बे। ज़्यादा होने पर बाली की गर्दन सड़कर टूट जाती है।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Use resistant varieties and certified seed.",
+      "hi": "रोग-रोधी किस्म और प्रमाणित बीज इस्तेमाल करें।"
+     },
+     {
+      "en": "Give nitrogen in parts, not all at once. Too much nitrogen makes blast worse.",
+      "hi": "नाइट्रोजन एक साथ न देकर कई बार में दें। ज़्यादा नाइट्रोजन से रोग बढ़ता है।"
+     },
+     {
+      "en": "Remove weeds and old infected stubble from the field and bunds.",
+      "hi": "खेत और मेड़ों से खरपतवार और पुराने रोगी ठूँठ हटाएँ।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "Treat seed with Pseudomonas fluorescens or Trichoderma before sowing.",
+      "hi": "बुवाई से पहले बीज को स्यूडोमोनास फ्लोरेसेंस या ट्राइकोडर्मा से उपचारित करें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "If spots are spreading, spray tricyclazole or isoprothiolane. Follow the label dose.",
+      "hi": "अगर धब्बे फैल रहे हैं तो ट्राइसाइक्लाज़ोल या आइसोप्रोथियोलेन छिड़कें। लेबल की मात्रा मानें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "tomato_early_blight",
+   "crop_id": 52,
+   "crop": {
+    "en": "Tomato",
+    "hi": "टमाटर"
+   },
+   "name": {
+    "en": "Early blight",
+    "hi": "अगेती झुलसा"
+   },
+   "symptoms": {
+    "en": "Brown spots with rings like a target on older leaves, with a yellow edge. Leaves dry and fall. Fruits can rot near the stem.",
+    "hi": "पुरानी पत्तियों पर निशाने जैसे छल्लों वाले भूरे धब्बे, किनारे पीले। पत्तियाँ सूखकर गिरती हैं। फल डंठल के पास सड़ सकते हैं।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Do not grow tomato, potato, brinjal or chilli in the same field for 2 to 3 years.",
+      "hi": "2 से 3 साल तक उसी खेत में टमाटर, आलू, बैंगन या मिर्च न उगाएँ।"
+     },
+     {
+      "en": "Pick off and burn the infected lower leaves.",
+      "hi": "रोगी निचली पत्तियाँ तोड़कर जला दें।"
+     },
+     {
+      "en": "Stake the plants, use drip or furrow watering, and mulch the soil.",
+      "hi": "पौधों को सहारा दें, ड्रिप या नाली से सिंचाई करें और मिट्टी पर मल्च बिछाएँ।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "Spray Trichoderma or Bacillus subtilis based products, or neem oil, at the first spots.",
+      "hi": "पहले धब्बे दिखते ही ट्राइकोडर्मा या बैसिलस सबटिलिस वाले उत्पाद या नीम का तेल छिड़कें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "If it keeps spreading, spray mancozeb or chlorothalonil. Follow the label dose and waiting period before harvest.",
+      "hi": "अगर फैलता रहे तो मैन्कोज़ेब या क्लोरोथैलोनिल छिड़कें। लेबल की मात्रा और तुड़ाई से पहले का इंतज़ार समय मानें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "maize_leaf_blight",
+   "crop_id": 29,
+   "crop": {
+    "en": "Maize",
+    "hi": "मक्का"
+   },
+   "name": {
+    "en": "Northern leaf blight",
+    "hi": "उत्तरी पत्ती झुलसा"
+   },
+   "symptoms": {
+    "en": "Long, cigar-shaped grey-green or tan patches on the leaves. In bad cases whole leaves dry up.",
+    "hi": "पत्तियों पर लंबे, सिगार जैसे धूसर-हरे या भूरे धब्बे। ज़्यादा होने पर पूरी पत्तियाँ सूख जाती हैं।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Grow resistant hybrids.",
+      "hi": "रोग-रोधी संकर किस्में उगाएँ।"
+     },
+     {
+      "en": "Rotate with a non-cereal crop and plough in old maize residue.",
+      "hi": "अनाज वाली फसल के बजाय दूसरी फसल के साथ फेर-बदल करें और पुराने मक्का के अवशेष जोतकर मिला दें।"
+     },
+     {
+      "en": "Use balanced fertilizer and keep good plant spacing.",
+      "hi": "संतुलित खाद दें और पौधों के बीच सही दूरी रखें।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "Treat seed with Trichoderma before sowing.",
+      "hi": "बुवाई से पहले बीज को ट्राइकोडर्मा से उपचारित करें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "If lesions spread to upper leaves, spray mancozeb or propiconazole. Follow the label dose.",
+      "hi": "अगर धब्बे ऊपरी पत्तियों तक फैलें तो मैन्कोज़ेब या प्रोपिकोनाज़ोल छिड़कें। लेबल की मात्रा मानें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "groundnut_leaf_spot",
+   "crop_id": 25,
+   "crop": {
+    "en": "Groundnut",
+    "hi": "मूंगफली"
+   },
+   "name": {
+    "en": "Early leaf spot (Tikka)",
+    "hi": "अगेती पर्ण धब्बा (टिक्का)"
+   },
+   "symptoms": {
+    "en": "Small brown round spots with a yellow ring on the leaves. Leaves turn yellow and fall early.",
+    "hi": "पत्तियों पर पीले घेरे वाले छोटे भूरे गोल धब्बे। पत्तियाँ पीली होकर जल्दी गिर जाती हैं।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Rotate with cereals and do not grow groundnut after groundnut.",
+      "hi": "अनाज वाली फसल के साथ फेर-बदल करें और मूंगफली के बाद मूंगफली न बोएँ।"
+     },
+     {
+      "en": "Sow on time and remove old crop residue.",
+      "hi": "समय पर बुवाई करें और पुराने फसल अवशेष हटा दें।"
+     },
+     {
+      "en": "Use tolerant varieties if available.",
+      "hi": "उपलब्ध हो तो सहनशील किस्में उगाएँ।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "Spray neem seed kernel extract, or treat seed with Trichoderma.",
+      "hi": "नीम की निबौली का अर्क छिड़कें या बीज को ट्राइकोडर्मा से उपचारित करें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "If spots are spreading, spray chlorothalonil or tebuconazole. Follow the label dose.",
+      "hi": "अगर धब्बे फैल रहे हैं तो क्लोरोथैलोनिल या टेबुकोनाज़ोल छिड़कें। लेबल की मात्रा मानें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "onion_purple_blotch",
+   "crop_id": 31,
+   "crop": {
+    "en": "Onion",
+    "hi": "प्याज"
+   },
+   "name": {
+    "en": "Purple blotch",
+    "hi": "बैंगनी धब्बा"
+   },
+   "symptoms": {
+    "en": "Small white sunken spots that turn purple-brown with a yellow edge. Leaves bend and fall over.",
+    "hi": "छोटे सफ़ेद धँसे धब्बे जो बैंगनी-भूरे हो जाते हैं और किनारे पीले होते हैं। पत्तियाँ मुड़कर गिर जाती हैं।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Rotate with non-onion crops for 2 to 3 years.",
+      "hi": "2 से 3 साल तक प्याज के बजाय दूसरी फसलों के साथ फेर-बदल करें।"
+     },
+     {
+      "en": "Make sure the field drains well and do not plant too thickly.",
+      "hi": "खेत में पानी की निकासी अच्छी रखें और बहुत घनी रोपाई न करें।"
+     },
+     {
+      "en": "Do not give too much nitrogen.",
+      "hi": "नाइट्रोजन ज़्यादा न दें।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "Treat seed or seedlings with Trichoderma.",
+      "hi": "बीज या पौध को ट्राइकोडर्मा से उपचारित करें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "If it spreads, spray mancozeb or iprodione with a sticker. Follow the label dose.",
+      "hi": "अगर फैले तो चिपकाने वाले पदार्थ के साथ मैन्कोज़ेब या इप्रोडियोन छिड़कें। लेबल की मात्रा मानें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "gram_ascochyta_blight",
+   "crop_id": 5,
+   "crop": {
+    "en": "Gram (chickpea)",
+    "hi": "चना"
+   },
+   "name": {
+    "en": "Ascochyta blight",
+    "hi": "एस्कोकाइटा झुलसा"
+   },
+   "symptoms": {
+    "en": "Brown spots with dark edges on leaves, stems and pods. Stems can break at the spots.",
+    "hi": "पत्तियों, तनों और फलियों पर गहरे किनारे वाले भूरे धब्बे। धब्बों की जगह तने टूट सकते हैं।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Use disease-free certified seed and resistant varieties.",
+      "hi": "रोगमुक्त प्रमाणित बीज और रोग-रोधी किस्में इस्तेमाल करें।"
+     },
+     {
+      "en": "Rotate crops and do not sow in very wet soil.",
+      "hi": "फसल चक्र अपनाएँ और बहुत गीली मिट्टी में बुवाई न करें।"
+     },
+     {
+      "en": "Remove and burn infected plants and old residue.",
+      "hi": "रोगी पौधे और पुराने अवशेष निकालकर जला दें।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "Treat seed with Trichoderma before sowing.",
+      "hi": "बुवाई से पहले बीज को ट्राइकोडर्मा से उपचारित करें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "If it spreads in cool, damp weather, spray chlorothalonil or mancozeb. Follow the label dose.",
+      "hi": "ठंडे नम मौसम में फैले तो क्लोरोथैलोनिल या मैन्कोज़ेब छिड़कें। लेबल की मात्रा मानें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "pearlmillet_downy_mildew",
+   "crop_id": 1,
+   "crop": {
+    "en": "Pearl millet",
+    "hi": "बाजरा"
+   },
+   "name": {
+    "en": "Downy mildew (green ear)",
+    "hi": "मृदुरोमिल आसिता (हरी बाली)"
+   },
+   "symptoms": {
+    "en": "Yellow-green streaks on leaves with white fuzzy growth underneath. Ears turn into leafy green tufts with no grain.",
+    "hi": "पत्तियों पर पीली-हरी धारियाँ और नीचे सफ़ेद रोएँदार परत। बालियाँ पत्तीनुमा हरे गुच्छों में बदल जाती हैं और दाने नहीं बनते।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Use resistant hybrids and certified seed.",
+      "hi": "रोग-रोधी संकर किस्में और प्रमाणित बीज इस्तेमाल करें।"
+     },
+     {
+      "en": "Pull out and burn infected plants in the first 30 days, before the spores spread.",
+      "hi": "पहले 30 दिनों में रोगी पौधे उखाड़कर जला दें, ताकि बीजाणु न फैलें।"
+     },
+     {
+      "en": "Sow early with the first rains and avoid water-logging.",
+      "hi": "पहली बारिश के साथ जल्दी बुवाई करें और खेत में पानी न रुकने दें।"
+     }
+    ],
+    "biological": [
+     {
+      "en": "Use good-quality seed and keep the field clean of grassy weeds.",
+      "hi": "अच्छी गुणवत्ता का बीज लें और खेत को घास वाले खरपतवार से साफ़ रखें।"
+     }
+    ],
+    "chemical": [
+     {
+      "en": "Treat seed with metalaxyl before sowing. This is the main chemical protection. Follow the label dose.",
+      "hi": "बुवाई से पहले बीज को मेटालैक्सिल से उपचारित करें। यही मुख्य रासायनिक सुरक्षा है। लेबल की मात्रा मानें।"
+     }
+    ]
+   }
+  },
+  {
+   "key": "healthy",
+   "crop_id": null,
+   "crop": {
+    "en": "Any crop",
+    "hi": "कोई भी फसल"
+   },
+   "name": {
+    "en": "Healthy leaf",
+    "hi": "स्वस्थ पत्ती"
+   },
+   "symptoms": {
+    "en": "No clear sign of disease in this photo.",
+    "hi": "इस फ़ोटो में बीमारी का कोई साफ़ संकेत नहीं दिखा।"
+   },
+   "ipm": {
+    "cultural": [
+     {
+      "en": "Keep checking your field every week.",
+      "hi": "हर हफ़्ते अपने खेत की जाँच करते रहें।"
+     },
+     {
+      "en": "Use balanced fertilizer and water the crop on time.",
+      "hi": "संतुलित खाद दें और समय पर सिंचाई करें।"
+     }
+    ],
+    "biological": [],
+    "chemical": []
+   }
+  }
+ ]
+}

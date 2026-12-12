@@ -7,10 +7,12 @@ import settings
 from auth_routes import router as auth_router
 from crop_routes import router as crop_router
 from fertilizer_routes import router as fert_router
+from risk_routes import router as risk_router
+from scan_routes import router as scan_router
 from me_routes import router as me_router
 from model_service import model_status
 
-app = FastAPI(title="Kisan Saathi API", version="0.4.0")
+app = FastAPI(title="Kisan Saathi API", version="0.5.0")
 
 origins = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",") if o.strip()]
 app.add_middleware(
@@ -25,6 +27,8 @@ app.include_router(auth_router)
 app.include_router(me_router)
 app.include_router(crop_router)
 app.include_router(fert_router)
+app.include_router(scan_router)
+app.include_router(risk_router)
 
 
 @app.get("/")
@@ -42,7 +46,7 @@ def health():
         "env": settings.APP_ENV,
         "model": model_status(),
         "providers": {
-            "weather": os.getenv("WEATHER_PROVIDER", "mock"),
+            "weather": os.getenv("WEATHER_PROVIDER", "openmeteo"),
             "disease_model": os.getenv("DISEASE_MODEL", "mock"),
             "otp": settings.OTP_PROVIDER,
         },

@@ -166,3 +166,21 @@ details summary { cursor: pointer; font-weight: 700; color: var(--green-2); padd
 .buy li:last-child { border-bottom: 0; }
 .buy-name { font-weight: 800; }
 .buy li > span:last-child { text-align: right; }
+
+/* ---------- Stage 3: scan and risk ---------- */
+.drop { border: 2px dashed var(--green-2); background: #f1f8f4; color: var(--green); border-radius: 16px; padding: 40px 16px; font-weight: 700; font-size: 16px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.drop span { font-size: 36px; }
+.leaf-preview { width: 100%; max-height: 320px; object-fit: cover; border-radius: 14px; }
+.field.demo span { color: var(--muted); font-size: 12px; }
+.ring-row { display: flex; gap: 16px; align-items: center; }
+.ring { width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center; flex: none; position: relative; }
+.ring::before { content: ""; position: absolute; inset: 10px; background: #fff; border-radius: 50%; }
+.ring span { position: relative; font-weight: 800; font-size: 20px; }
+.unsure { color: #8a5a00; font-weight: 600; margin: 0; }
+.notice.warnbox { background: #fff3d6; color: #7a4f00; }
+.steps-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+.rung { border-left: 4px solid var(--green-2); }
+.card.expert { border-color: #f2b84b; background: #fffaf0; }
+.hist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
+.hist li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.hist li:last-child { border-bottom: 0; }

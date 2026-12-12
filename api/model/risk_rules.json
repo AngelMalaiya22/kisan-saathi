@@ -1,0 +1,196 @@
+{
+ "_note": "Starter rules. A plant pathologist should review these before wide use. Points add up to a score out of about 100. Edit freely.",
+ "levels": {
+  "medium_from": 30,
+  "high_from": 60
+ },
+ "rain_day_mm": 1.0,
+ "diseases": {
+  "wheat_yellow_rust": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 8,
+    "max": 18,
+    "points": 35
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 70,
+    "points": 25
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 2,
+    "points": 15
+   },
+   {
+    "id": "n_high",
+    "var": "soil_n_rating",
+    "eq": "high",
+    "points": 10
+   }
+  ],
+  "rice_blast": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 20,
+    "max": 30,
+    "points": 25
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 85,
+    "points": 30
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 3,
+    "points": 20
+   },
+   {
+    "id": "n_high",
+    "var": "soil_n_rating",
+    "eq": "high",
+    "points": 15
+   }
+  ],
+  "tomato_early_blight": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 24,
+    "max": 30,
+    "points": 25
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 75,
+    "points": 25
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 2,
+    "points": 20
+   },
+   {
+    "id": "n_low",
+    "var": "soil_n_rating",
+    "eq": "low",
+    "points": 10
+   }
+  ],
+  "maize_leaf_blight": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 18,
+    "max": 27,
+    "points": 25
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 80,
+    "points": 30
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 2,
+    "points": 20
+   }
+  ],
+  "groundnut_leaf_spot": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 25,
+    "max": 30,
+    "points": 20
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 80,
+    "points": 30
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 2,
+    "points": 20
+   }
+  ],
+  "onion_purple_blotch": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 20,
+    "max": 30,
+    "points": 20
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 80,
+    "points": 30
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 2,
+    "points": 20
+   }
+  ],
+  "gram_ascochyta_blight": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 15,
+    "max": 25,
+    "points": 25
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 75,
+    "points": 25
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 2,
+    "points": 25
+   }
+  ],
+  "pearlmillet_downy_mildew": [
+   {
+    "id": "temp",
+    "var": "temp_avg",
+    "min": 20,
+    "max": 30,
+    "points": 20
+   },
+   {
+    "id": "hum",
+    "var": "hum_avg",
+    "min": 85,
+    "points": 30
+   },
+   {
+    "id": "rain",
+    "var": "rain_days",
+    "min": 3,
+    "points": 25
+   }
+  ]
+ }
+}
