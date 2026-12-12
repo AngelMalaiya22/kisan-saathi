@@ -1,0 +1,90 @@
+{
+  "_note": "STARTER LIST. Written from general public knowledge, NOT yet checked by an agriculture officer. Benefits, rates and last dates change every year and differ by state. Edit this file to correct anything. 'apply_by' is left empty on purpose: fill it only from the official notice. Set reviewed to true after a officer checks each scheme.",
+  "reviewed": false,
+  "schemes": [
+    {
+      "id": "pm-kisan",
+      "name": {"en": "PM-KISAN", "hi": "पीएम-किसान"},
+      "benefit": {"en": "Income support of Rs 6,000 per year to eligible farmer families, paid in three instalments of Rs 2,000 straight into the bank account.", "hi": "पात्र किसान परिवारों को सालाना 6,000 रुपये की आय सहायता, 2,000 रुपये की तीन किस्तों में सीधे बैंक खाते में।"},
+      "who": {"en": "Farmer families who own cultivable land. Some categories (for example income-tax payers and holders of high posts) are not eligible.", "hi": "खेती योग्य जमीन वाले किसान परिवार। कुछ श्रेणियाँ (जैसे आयकर दाता, उच्च पदधारी) पात्र नहीं हैं।"},
+      "documents": [
+        {"en": "Land record (khatauni / khasra)", "hi": "भूमि रिकॉर्ड (खतौनी / खसरा)"},
+        {"en": "Bank passbook (account number and IFSC)", "hi": "बैंक पासबुक (खाता संख्या और IFSC)"},
+        {"en": "Mobile number linked to the bank account", "hi": "बैंक खाते से जुड़ा मोबाइल नंबर"},
+        {"en": "e-KYC done (the scheme asks for it)", "hi": "ई-केवाईसी पूरी हो (योजना में आवश्यक)"}
+      ],
+      "how": {"en": "Register on the official portal, or at a Common Service Centre or your local agriculture office.", "hi": "आधिकारिक पोर्टल पर, या कॉमन सर्विस सेंटर या स्थानीय कृषि कार्यालय में पंजीकरण करें।"},
+      "link": "https://pmkisan.gov.in/",
+      "apply_by": null
+    },
+    {
+      "id": "pmfby",
+      "name": {"en": "PM Fasal Bima Yojana (crop insurance)", "hi": "प्रधानमंत्री फसल बीमा योजना"},
+      "benefit": {"en": "Insurance cover for crop loss from natural calamities, pests and diseases. Farmers pay a small premium; the government pays the rest.", "hi": "प्राकृतिक आपदा, कीट और रोग से फसल नुकसान पर बीमा सुरक्षा। किसान थोड़ा प्रीमियम देते हैं, बाकी सरकार देती है।"},
+      "who": {"en": "Farmers growing notified crops in notified areas. Loan-taking farmers are usually enrolled through their bank; others can enrol themselves.", "hi": "अधिसूचित क्षेत्रों में अधिसूचित फसलें उगाने वाले किसान। ऋण लेने वाले किसान आमतौर पर बैंक से जुड़ते हैं, अन्य स्वयं नामांकन कर सकते हैं।"},
+      "documents": [
+        {"en": "Land record or tenancy / sowing proof", "hi": "भूमि रिकॉर्ड या बटाईदारी / बुवाई का प्रमाण"},
+        {"en": "Bank passbook", "hi": "बैंक पासबुक"},
+        {"en": "Sowing declaration for the season", "hi": "सीजन की बुवाई घोषणा"}
+      ],
+      "how": {"en": "Apply through your bank, a Common Service Centre or the official portal. The last date is different for each season and state, so check it early.", "hi": "बैंक, कॉमन सर्विस सेंटर या आधिकारिक पोर्टल से आवेदन करें। अंतिम तिथि हर सीजन और राज्य में अलग होती है, इसलिए पहले से पता करें।"},
+      "link": "https://pmfby.gov.in/",
+      "apply_by": null
+    },
+    {
+      "id": "kcc",
+      "name": {"en": "Kisan Credit Card (KCC)", "hi": "किसान क्रेडिट कार्ड (KCC)"},
+      "benefit": {"en": "Short-term farm loans at a lower, subsidised interest rate for seed, fertiliser and other farm needs. The limit and rate are set by the government and the bank.", "hi": "बीज, खाद और अन्य खेती की जरूरतों के लिए कम (अनुदानित) ब्याज पर अल्पकालिक कृषि ऋण। सीमा और दर सरकार और बैंक तय करते हैं।"},
+      "who": {"en": "Farmers, tenant farmers, sharecroppers, and fishermen / animal keepers in many cases.", "hi": "किसान, बटाईदार, और कई मामलों में मछुआरे / पशुपालक।"},
+      "documents": [
+        {"en": "Land record", "hi": "भूमि रिकॉर्ड"},
+        {"en": "Identity and address proof", "hi": "पहचान और पते का प्रमाण"},
+        {"en": "Passport photos", "hi": "पासपोर्ट फोटो"},
+        {"en": "Bank account details", "hi": "बैंक खाते का विवरण"}
+      ],
+      "how": {"en": "Apply at your bank branch (cooperative, regional rural or commercial bank). Ask the bank for the current limit and interest rate.", "hi": "अपनी बैंक शाखा (सहकारी, ग्रामीण या वाणिज्यिक बैंक) में आवेदन करें। मौजूदा सीमा और ब्याज दर बैंक से पूछें।"},
+      "link": null,
+      "apply_by": null
+    },
+    {
+      "id": "soil-health-card",
+      "name": {"en": "Soil Health Card", "hi": "मृदा स्वास्थ्य कार्ड"},
+      "benefit": {"en": "Free soil test and a card that shows what your soil has and how much fertiliser to use. You can type these values into the Fertilizer screen of this app.", "hi": "मुफ्त मिट्टी जाँच और एक कार्ड जो बताता है कि आपकी मिट्टी में क्या है और कितनी खाद डालें। इन मानों को इस ऐप की खाद स्क्रीन में भर सकते हैं।"},
+      "who": {"en": "All farmers.", "hi": "सभी किसान।"},
+      "documents": [
+        {"en": "Farmer details and plot / survey number", "hi": "किसान का विवरण और खेत / सर्वे नंबर"}
+      ],
+      "how": {"en": "Contact your local agriculture office to get a soil sample taken from your field.", "hi": "खेत की मिट्टी का नमूना दिलवाने के लिए स्थानीय कृषि कार्यालय से संपर्क करें।"},
+      "link": "https://soilhealth.dac.gov.in/",
+      "apply_by": null
+    },
+    {
+      "id": "enam",
+      "name": {"en": "e-NAM (online mandi)", "hi": "ई-नाम (ऑनलाइन मंडी)"},
+      "benefit": {"en": "Sell produce to buyers across many mandis through an online platform, to find better prices.", "hi": "ऑनलाइन मंच से कई मंडियों के खरीदारों को उपज बेचें, ताकि बेहतर भाव मिल सके।"},
+      "who": {"en": "Farmers selling at mandis that are connected to e-NAM.", "hi": "ई-नाम से जुड़ी मंडियों में बेचने वाले किसान।"},
+      "documents": [
+        {"en": "Identity proof", "hi": "पहचान प्रमाण"},
+        {"en": "Bank account details", "hi": "बैंक खाते का विवरण"},
+        {"en": "Mobile number", "hi": "मोबाइल नंबर"}
+      ],
+      "how": {"en": "Register at your nearest e-NAM mandi or on the official website.", "hi": "नजदीकी ई-नाम मंडी में या आधिकारिक वेबसाइट पर पंजीकरण करें।"},
+      "link": "https://enam.gov.in/",
+      "apply_by": null
+    },
+    {
+      "id": "pm-kusum",
+      "name": {"en": "PM-KUSUM (solar pumps)", "hi": "पीएम-कुसुम (सोलर पंप)"},
+      "benefit": {"en": "Subsidy to install solar water pumps or solar power on farmland, to cut diesel and electricity costs.", "hi": "डीजल और बिजली खर्च घटाने के लिए खेत में सोलर पंप या सोलर बिजली लगाने पर सब्सिडी।"},
+      "who": {"en": "Farmers in states that have opened the scheme. Availability and subsidy differ by state.", "hi": "जिन राज्यों में योजना चालू है वहाँ के किसान। उपलब्धता और सब्सिडी राज्य के अनुसार अलग।"},
+      "documents": [
+        {"en": "Land record", "hi": "भूमि रिकॉर्ड"},
+        {"en": "Identity proof", "hi": "पहचान प्रमाण"},
+        {"en": "Bank account details", "hi": "बैंक खाते का विवरण"}
+      ],
+      "how": {"en": "Ask your state agency or agriculture office whether the scheme is open in your district and how to apply.", "hi": "अपने राज्य की एजेंसी या कृषि कार्यालय से पूछें कि आपके जिले में योजना खुली है या नहीं और आवेदन कैसे करें।"},
+      "link": "https://pmkusum.mnre.gov.in/",
+      "apply_by": null
+    }
+  ]
+}

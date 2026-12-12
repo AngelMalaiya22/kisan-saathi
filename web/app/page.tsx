@@ -12,8 +12,8 @@ const FEATURES: { key: string; href?: string }[] = [
   { key: "featureFert", href: "/fertilizer" },
   { key: "featureScan", href: "/scan" },
   { key: "featureRisk", href: "/risk" },
-  { key: "featureMarket" },
-  { key: "featureSchemes" },
+  { key: "featureMarket", href: "/market" },
+  { key: "featureSchemes", href: "/schemes" },
 ];
 
 export default function Home() {

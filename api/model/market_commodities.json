@@ -1,0 +1,343 @@
+{
+ "_note": "Agmarknet commodity names are best guesses. Run tools/list_commodities.py with your key to see the exact names and fix any that do not match. sample_price is used ONLY by the mock provider (Rs per quintal) and is not real data.",
+ "crops": [
+  {
+   "id": 0,
+   "agmarknet": [
+    "Cabbage"
+   ],
+   "sample_price": 1500
+  },
+  {
+   "id": 1,
+   "agmarknet": [
+    "Bajra(Pearl Millet/Cumbu)"
+   ],
+   "sample_price": 2400
+  },
+  {
+   "id": 3,
+   "agmarknet": [
+    "Ash Gourd"
+   ],
+   "sample_price": 1800
+  },
+  {
+   "id": 4,
+   "agmarknet": [
+    "Beetroot"
+   ],
+   "sample_price": 2200
+  },
+  {
+   "id": 5,
+   "agmarknet": [
+    "Bengal Gram(Gram)(Whole)"
+   ],
+   "sample_price": 5600
+  },
+  {
+   "id": 6,
+   "agmarknet": [
+    "Bhindi(Ladies Finger)"
+   ],
+   "sample_price": 3500
+  },
+  {
+   "id": 7,
+   "agmarknet": [
+    "Bitter gourd"
+   ],
+   "sample_price": 3500
+  },
+  {
+   "id": 8,
+   "agmarknet": [
+    "Black Gram (Urd Beans)(Whole)"
+   ],
+   "sample_price": 7000
+  },
+  {
+   "id": 9,
+   "agmarknet": [
+    "Bottle gourd"
+   ],
+   "sample_price": 2000
+  },
+  {
+   "id": 10,
+   "agmarknet": [
+    "Brinjal"
+   ],
+   "sample_price": 2500
+  },
+  {
+   "id": 11,
+   "agmarknet": [
+    "Capsicum"
+   ],
+   "sample_price": 4500
+  },
+  {
+   "id": 12,
+   "agmarknet": [
+    "Carrot"
+   ],
+   "sample_price": 2800
+  },
+  {
+   "id": 13,
+   "agmarknet": [
+    "Castor Seed"
+   ],
+   "sample_price": 6200
+  },
+  {
+   "id": 14,
+   "agmarknet": [
+    "Cauliflower"
+   ],
+   "sample_price": 2500
+  },
+  {
+   "id": 15,
+   "agmarknet": [
+    "Green Chilli",
+    "Dry Chillies"
+   ],
+   "sample_price": 4000
+  },
+  {
+   "id": 17,
+   "agmarknet": [
+    "Cluster beans"
+   ],
+   "sample_price": 4500
+  },
+  {
+   "id": 18,
+   "agmarknet": [
+    "Cotton"
+   ],
+   "sample_price": 7000
+  },
+  {
+   "id": 19,
+   "agmarknet": [
+    "Cowpea(Lobia/Karamani)"
+   ],
+   "sample_price": 5500
+  },
+  {
+   "id": 20,
+   "agmarknet": [
+    "Cucumbar(Kheera)"
+   ],
+   "sample_price": 2500
+  },
+  {
+   "id": 21,
+   "agmarknet": [
+    "Elephant Foot Yam (Suran)"
+   ],
+   "sample_price": 3500
+  },
+  {
+   "id": 22,
+   "agmarknet": [
+    "French Beans (Frasbean)"
+   ],
+   "sample_price": 4000
+  },
+  {
+   "id": 23,
+   "agmarknet": [
+    "Sesamum(Sesame,Gingelly,Til)"
+   ],
+   "sample_price": 9500
+  },
+  {
+   "id": 24,
+   "agmarknet": [
+    "Green Gram (Moong)(Whole)"
+   ],
+   "sample_price": 7500
+  },
+  {
+   "id": 25,
+   "agmarknet": [
+    "Groundnut"
+   ],
+   "sample_price": 6000
+  },
+  {
+   "id": 26,
+   "agmarknet": [
+    "Horse Gram"
+   ],
+   "sample_price": 4500
+  },
+  {
+   "id": 27,
+   "agmarknet": [
+    "Jute"
+   ],
+   "sample_price": 5000
+  },
+  {
+   "id": 29,
+   "agmarknet": [
+    "Maize"
+   ],
+   "sample_price": 2100
+  },
+  {
+   "id": 30,
+   "agmarknet": [
+    "Musk Melon"
+   ],
+   "sample_price": 2500
+  },
+  {
+   "id": 31,
+   "agmarknet": [
+    "Onion"
+   ],
+   "sample_price": 1800
+  },
+  {
+   "id": 33,
+   "agmarknet": [
+    "Peas Wet"
+   ],
+   "sample_price": 4000
+  },
+  {
+   "id": 34,
+   "agmarknet": [
+    "Pumpkin"
+   ],
+   "sample_price": 1800
+  },
+  {
+   "id": 35,
+   "agmarknet": [
+    "Raddish"
+   ],
+   "sample_price": 1800
+  },
+  {
+   "id": 36,
+   "agmarknet": [
+    "Ragi (Finger Millet)"
+   ],
+   "sample_price": 3500
+  },
+  {
+   "id": 37,
+   "agmarknet": [
+    "Arhar (Tur/Red Gram)(Whole)"
+   ],
+   "sample_price": 7000
+  },
+  {
+   "id": 38,
+   "agmarknet": [
+    "Ridgeguard(Tori)"
+   ],
+   "sample_price": 3500
+  },
+  {
+   "id": 39,
+   "agmarknet": [
+    "Rice",
+    "Paddy(Dhan)(Common)"
+   ],
+   "sample_price": 2400
+  },
+  {
+   "id": 41,
+   "agmarknet": [
+    "Onion"
+   ],
+   "sample_price": 1800
+  },
+  {
+   "id": 42,
+   "agmarknet": [
+    "Snakeguard"
+   ],
+   "sample_price": 3000
+  },
+  {
+   "id": 43,
+   "agmarknet": [
+    "Jowar(Sorghum)"
+   ],
+   "sample_price": 3000
+  },
+  {
+   "id": 44,
+   "agmarknet": [
+    "Soyabean"
+   ],
+   "sample_price": 4500
+  },
+  {
+   "id": 47,
+   "agmarknet": [
+    "Sunflower"
+   ],
+   "sample_price": 6500
+  },
+  {
+   "id": 48,
+   "agmarknet": [
+    "Sweet Potato"
+   ],
+   "sample_price": 2500
+  },
+  {
+   "id": 49,
+   "agmarknet": [
+    "Tapioca"
+   ],
+   "sample_price": 2200
+  },
+  {
+   "id": 51,
+   "agmarknet": [
+    "Tinda"
+   ],
+   "sample_price": 4000
+  },
+  {
+   "id": 52,
+   "agmarknet": [
+    "Tomato"
+   ],
+   "sample_price": 2000
+  },
+  {
+   "id": 54,
+   "agmarknet": [
+    "Cowpea (Veg)"
+   ],
+   "sample_price": 3500
+  },
+  {
+   "id": 55,
+   "agmarknet": [
+    "Water Melon"
+   ],
+   "sample_price": 1500
+  },
+  {
+   "id": 56,
+   "agmarknet": [
+    "Wheat"
+   ],
+   "sample_price": 2500
+  }
+ ]
+}
